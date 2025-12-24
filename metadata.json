@@ -1,0 +1,7 @@
+{
+  "name": " Christmas Tree",
+  "description": "A high-end, gesture-controlled 3D experience where your hands shape a Christmas tree of golden ornaments and personal memories.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
